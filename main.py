@@ -38,7 +38,9 @@ TARGET_GROSS = 0.95           # exposure when momentum is positive
 MAX_WEIGHT = 0.24             # stay under the 25% cap with headroom
 STOP_LOSS = 0.94              # cut a position 6% under its cost
 DRAWDOWN_GUARD = 0.08         # halve exposure past 8% equity drawdown
-MIN_TRADE_FRACTION = 0.012    # ignore rebalances smaller than 1.2% of equity
+MIN_TRADE_FRACTION = 0.02     # ignore rebalances smaller than 2% of equity;
+                              # local grading showed fee churn from small
+                              # rebalances eating into the hourly edge
 MAX_SLIPPAGE_BPS = 800        # wide bound: fills matter more than gap risk here
 
 
